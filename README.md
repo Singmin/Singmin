@@ -126,8 +126,8 @@ One-click process-scoped HTTP proxy launcher for Google Antigravity on Windows a
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Singmin&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" height="165" alt="Singmin GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Singmin&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" height="165" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/Singmin/Singmin/output/3-stats.svg" height="170" alt="Singmin GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/Singmin/Singmin/output/2-most-commit-language.svg" height="170" alt="Most Commit Languages" />
 </p>
 
 ---
